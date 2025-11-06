@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- PAGE 1: USER INFO -->
+  <div id="user-form" class="container">
+    <h2>Enter Your Information</h2>
+    <input type="text" id="userName" placeholder="Your Name" required><br>
+    <input type="text" id="fatherName" placeholder="Father Name" required><br>
+    <input type="text" id="whatsapp" placeholder="WhatsApp Number" required><br>
+
+    <select id="course">
+      <option value="">Select Course</option>
+      <option value="Web & App">Web & App Development</option>
+      <option value="Flutter">Flutter</option>
+      <option value="Graphic Designing">Graphic Designing</option>
+    </select><br>
+
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <!-- PAGE 2: QUIZ -->
+  <div id="quiz-container" class="container" style="display:none;">
+    <h2>Quiz App</h2>
+    <div id="question"></div>
+    <div id="options"></div>
+    <button id="next-btn" onclick="nextQuestion()">Next</button>
+  </div>
+
+  <!-- PAGE 3: RESULT -->
+  <div id="result-container" class="container" style="display:none;">
+    <h2>Quiz Completed</h2>
+    <div id="final-result"></div>
+  </div>
+
+ 
+<script src="./app.js"></script>
+</body>
+</html>
